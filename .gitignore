@@ -1,0 +1,4 @@
+uploads/*
+!uploads/.htaccess
+inc/base.sqlite
+config.local.php
